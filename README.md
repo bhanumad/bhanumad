@@ -3,14 +3,14 @@
 # Hi, I'm Bhanu 👋
 ### Data Engineer · ML Engineer · Cloud Builder
 
-<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=600&lines=Master+of+Data+Science+%40+RMIT+Melbourne;Data+Engineering+on+Microsoft+Fabric;Building+production-grade+ML+%26+RAG+systems;Open+to+Graduate+Roles+in+Australia+%F0%9F%87%A6%F0%9F%87%BA" alt="Typing SVG" />
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=58A6FF&center=true&vCenter=true&width=640&lines=Master+of+Data+Science+%40+RMIT+Melbourne;Data+Engineering+on+Microsoft+Fabric;Building+production-grade+ML+%26+RAG+systems;Open+to+Graduate+Roles+in+Australia+%F0%9F%87%A6%F0%9F%87%BA" alt="Typing SVG" />
 
 <br/>
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/YOUR_HANDLE)
 [![Portfolio](https://img.shields.io/badge/Portfolio-bhanuchandu.com-58A6FF?style=for-the-badge&logo=googlechrome&logoColor=white)](https://bhanuchandu.com)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/bochu-bhanuchandu)
 [![Email](https://img.shields.io/badge/Email-Contact-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:bochu.bhanuchandu@gmail.com)
-[![Profile Views](https://komarev.com/ghpvc/?username=bhanumad&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS)](https://github.com/bhanumad)
+![Profile Views](https://komarev.com/ghpvc/?username=bhanumad&style=for-the-badge&color=58A6FF&label=PROFILE+VIEWS)
 
 </div>
 
@@ -18,18 +18,21 @@
 
 ## 🚀 Featured Projects
 
-### 🛣️ ARAAP — Accident Risk Analytics Platform
-> **End-to-end data engineering pipeline on Microsoft Fabric — [araap-data-pipeline](https://github.com/bhanumad/araap-data-pipeline)**
+### 🛣️ ARAAP: Accident Risk Analytics Platform
+> **End-to-end data engineering on Microsoft Fabric** · [Repo](https://github.com/bhanumad/araap-data-pipeline) · [Live dashboard](https://bhanuchandu.com/dashboard.html)
 
-A metadata-driven medallion pipeline over the full Victorian road crash dataset (~2.5M raw rows per run). Bronze → Silver → Gold with a galaxy star schema (4 fact tables, ~15 conformed dimensions), SCD Type 2 history via Delta MERGE, a central audit layer, and a text-to-SQL data bot for stakeholders. Covers ~203K crashes from 2012–2026.
+A metadata-driven medallion pipeline over the full Victorian road crash dataset (~2.5M raw rows per run), covering ~203K crashes from 2012 to 2026.
+
+- **Bronze → Silver → Gold** with a galaxy star schema: 4 fact tables, ~15 conformed dimensions
+- **SCD Type 2** change history via Delta MERGE
+- **Central audit layer** for orchestration and run tracking
+- **Text-to-SQL data bot** so stakeholders can query the data in plain English
 
 ![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=flat&logo=microsoftazure&logoColor=white)
 ![PySpark](https://img.shields.io/badge/PySpark-E25A1C?style=flat&logo=apachespark&logoColor=white)
 ![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=flat&logo=databricks&logoColor=white)
 ![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
 ![Cloudflare](https://img.shields.io/badge/Cloudflare_D1-F38020?style=flat&logo=cloudflare&logoColor=white)
-
-**Highlights:** Medallion + star schema · SCD2 change history · Metadata-driven config · Pipeline orchestration & audit · RAG data bot
 
 <table>
 <tr>
@@ -38,30 +41,30 @@ A metadata-driven medallion pipeline over the full Victorian road crash dataset 
 ### 🎙️ Voice AI Analytics Platform
 > **Industry project with Heya AI via RMIT**
 
-Production-grade analytics platform for voice AI call data. Built a multi-tenant **RAG agent** with real-time query capabilities over live client data.
+Analytics platform for voice AI call data, built on real client data. Includes a multi-tenant **RAG agent** with real-time querying over call transcripts.
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=flat&logo=python&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat&logo=fastapi&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=flat&logo=chainlink&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-4169E1?style=flat&logo=postgresql&logoColor=white)
 
-**Highlights:** Real client data · Multi-tenant architecture · Deployed to production
+**Highlights:** Real client data · Multi-tenant · RAG
 
 </td>
 <td width="50%" valign="top">
 
 ### ☁️ AWS Music Subscription Platform
-> **Cloud architecture benchmarking — solo build**
+> **Cloud architecture comparison · solo build**
 
-Designed and benchmarked **3 distinct AWS architectures** — serverless, containerised, and hybrid — comparing cost, latency, and scalability at scale.
+Built the same app on **3 AWS architectures** (EC2, ECS Fargate, Lambda + API Gateway) to compare cost, latency and scalability.
 
-![AWS Lambda](https://img.shields.io/badge/AWS_Lambda-FF9900?style=flat&logo=awslambda&logoColor=white)
-![ECS Fargate](https://img.shields.io/badge/ECS_Fargate-FF9900?style=flat&logo=amazonecs&logoColor=white)
 ![EC2](https://img.shields.io/badge/EC2-FF9900?style=flat&logo=amazonec2&logoColor=white)
+![ECS Fargate](https://img.shields.io/badge/ECS_Fargate-FF9900?style=flat&logo=amazonecs&logoColor=white)
+![Lambda](https://img.shields.io/badge/Lambda-FF9900?style=flat&logo=awslambda&logoColor=white)
 ![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat&logo=amazondynamodb&logoColor=white)
 ![S3](https://img.shields.io/badge/S3-569A31?style=flat&logo=amazons3&logoColor=white)
 
-**Highlights:** Architecture trade-off analysis · Cost modelling · Performance benchmarks
+**Highlights:** Architecture trade-offs · Serverless vs containers
 
 </td>
 </tr>
@@ -73,25 +76,20 @@ Designed and benchmarked **3 distinct AWS architectures** — serverless, contai
 
 <div align="center">
 
-**Languages & Core**
+**Languages & Databases**
 
-[![My Skills](https://skillicons.dev/icons?i=python,r,postgres,sqlite,mongodb,html,css,js&theme=dark)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=python,r,js,postgres,sqlite,mongodb&theme=dark)](https://skillicons.dev)
 
-**Data Engineering & Cloud**
+**Data Engineering & BI**
 
-![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=flat&logo=microsoftazure&logoColor=white)
-![PySpark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=flat&logo=apachespark&logoColor=white)
-![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=flat&logo=databricks&logoColor=white)
-![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=flat&logo=powerbi&logoColor=black)
-[![My Skills](https://skillicons.dev/icons?i=aws,cloudflare,azure,docker&theme=dark)](https://skillicons.dev)
+![Microsoft Fabric](https://img.shields.io/badge/Microsoft_Fabric-117865?style=for-the-badge&logo=microsoftazure&logoColor=white)
+![Apache Spark](https://img.shields.io/badge/Apache_Spark-E25A1C?style=for-the-badge&logo=apachespark&logoColor=white)
+![Delta Lake](https://img.shields.io/badge/Delta_Lake-00ADD4?style=for-the-badge&logo=databricks&logoColor=white)
+![Power BI](https://img.shields.io/badge/Power_BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black)
 
-**ML / AI**
+**Cloud, ML & Tools**
 
-[![My Skills](https://skillicons.dev/icons?i=tensorflow,pytorch,sklearn&theme=dark)](https://skillicons.dev)
-
-**Tools**
-
-[![My Skills](https://skillicons.dev/icons?i=vscode,jupyter,git,github,figma&theme=dark)](https://skillicons.dev)
+[![Skills](https://skillicons.dev/icons?i=aws,azure,cloudflare,docker,pytorch,tensorflow,sklearn,git,github,vscode,jupyter&theme=dark)](https://skillicons.dev)
 
 </div>
 
@@ -106,7 +104,7 @@ Designed and benchmarked **3 distinct AWS architectures** — serverless, contai
 
 **🏗️ Data Engineering**
 
-Microsoft Fabric · PySpark · Delta Lake · Medallion architecture · SCD2 · Star schema · Pipeline orchestration
+Microsoft Fabric · PySpark · Delta Lake · Medallion architecture · SCD2 · Star schema · Orchestration
 
 </td>
 <td align="center" width="33%">
@@ -129,6 +127,14 @@ RAG systems · LLM integration · FastAPI · AWS multi-service · Cloudflare Wor
 
 ---
 
+## 🏅 Certifications
+
+[![AWS CCP](https://img.shields.io/badge/AWS-Cloud_Practitioner-FF9900?style=for-the-badge&logo=amazonaws&logoColor=white)](https://www.credly.com/badges/1ad76bcb-6a6b-4f49-831d-7b516e9d0d88)
+[![AZ-900](https://img.shields.io/badge/Microsoft-Azure_Fundamentals_AZ--900-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white)](https://learn.microsoft.com/api/credentials/share/en-au/BhanuchanduBochu-5994/B3FFD2AC4701C5E4?sharingId=F363570AD19D8A9E)
+![DP-700](https://img.shields.io/badge/DP--700_Fabric_Data_Engineer-In_progress-lightgrey?style=for-the-badge&logo=microsoft&logoColor=white)
+
+---
+
 ## 📈 GitHub Stats
 
 <div align="center">
@@ -144,14 +150,14 @@ RAG systems · LLM integration · FastAPI · AWS multi-service · Cloudflare Wor
 
 | Degree | Institution | Year |
 |--------|-------------|------|
-| 🎓 Master of Data Science | RMIT University, Melbourne | 2024 – 2026 |
-| 🎓 Bachelor of Computer Applications | Madras University, India | 2020 – 2023 |
+| Master of Data Science | RMIT University, Melbourne | 2024 – 2026 |
+| Bachelor of Computer Applications | Madras University, India | 2020 – 2023 |
 
 ---
 
 <div align="center">
 
-🇦🇺 **Based in Melbourne, VIC** · Full Australian work rights (Subclass 485) · Open to graduate roles & internships anywhere in Australia
+📍 **Melbourne, VIC** · Open to graduate and entry-level data roles · Happy to relocate anywhere in Australia
 
 *"Building things that work in the real world, not just in notebooks."*
 
